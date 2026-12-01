@@ -1,4 +1,5 @@
 ## oi eu sou a Sâmili 👋
+Eu sou estudante do ensino médio e faço TI no IFC 
 
 <!--
 **samili-morando/samili-morando** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
