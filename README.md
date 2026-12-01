@@ -1,7 +1,6 @@
-## oi eu sou a Sâmili 👋
-Eu sou estudante do ensino médio e faço TI no IFC 
+## Oii eu sou a Sâmili 👋
 
-Aqui vocês poderão acompanhar meus projetos
+Aqui vocês poderão acompanhar meus projetos e realizações
 
 Sobre mim:
 
