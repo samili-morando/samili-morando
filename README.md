@@ -13,5 +13,5 @@ Um poucosobre a minha pessoa:
 - 😁 adoro conversar 
 - 🦋 sou bem criativa
 - 😉 dedicada e animada 
-- 💐 amo flores e insetos 
+- 💐 amo flores e insetos
 -->
