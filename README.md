@@ -1,11 +1,10 @@
 ## oi eu sou a Sâmili 👋
 Eu sou estudante do ensino médio e faço TI no IFC 
+Aqui vocês poderão acompanhar meus projetos
 
-<!--
-**samili-morando/samili-morando** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Um pouco sobre mim:
 
-Here are some ideas to get you started:
-
-- 🔭 Eu sou estudante de TI no ensino médio
-- 🌱 Estudo no IFC Campus Fraiburgo
--->
+🔭 Eu sou estudante de TI no ensino médio
+🌱 Estudo no IFC Campus Fraiburgo
+🔬🧬 Penso em fazer biologia
+🌸 Meu objetivo principal é focar nos estudos
